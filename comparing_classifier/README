@@ -1,0 +1,14 @@
+Bank Marketing Campaign Classification
+
+Business objective
+Identify likely term-deposit subscribers before outreach to improve targeting efficiency while limiting missed opportunities and unnecessary calls.
+
+
+Findings from earlier experiments
+The full dataset contains 41,188 campaign observations, with approximately 11.27% subscribers. The majority-class baseline achieves about 88.73% accuracy but identifies no subscribers. In the previously reported RBF SVM experiment, scaling age and retuning yielded 60.51% test accuracy, approximately 17% subscriber precision, 62% recall and 0.26 subscriber F1. This suggests a tradeoff between outreach coverage and targeting efficiency. These are historical experiment results, not results of the revised notebook. The notebook generates the final four-model comparison and findings when run; update this section with its actual winning model and results.
+
+Methodology
+Seven pre-call customer features; descriptive statistics and association tests; stratified 80/20 split; majority baseline; Logistic Regression, KNN, Decision Tree and RBF SVM; preprocessing pipelines; three-fold grid search optimizing binary F1; model comparison,coefficients and feature importance.
+
+Recommendations
+Pilot model-based targeting, choose thresholds using business costs, investigate additional pre-call predictors, and validate fairness and performance on future campaigns. 
